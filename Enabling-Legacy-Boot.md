@@ -12,4 +12,5 @@ When asked, selection option #1 for RW_LEGACY.  This does not require removing t
 - Once the script is done, inside a superuser shell enter: `crossystem dev_boot_usb=1 dev_boot_legacy=1`
 
 ###Notes
-- To skip the developer screen on boot, you can follow the steps listed on the [https://wiki.archlinux.org/index.php/Chrome_OS_devices#Boot_to_SeaBIOS_by_default](Arch Linux Wiki).  I have not done this, since it requires opening up the laptop and removing the write protect screw.  
+- To skip the developer screen on boot, you can follow the steps listed on the [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Chrome_OS_devices#Boot_to_SeaBIOS_by_default).  
+I have not done this, since it requires opening up the laptop and removing the write protect screw.  
