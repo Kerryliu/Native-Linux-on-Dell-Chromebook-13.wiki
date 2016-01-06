@@ -1,2 +1,9 @@
 **Keep in mind that while these steps worked on Arch Linux, they may or may not work on other distributions**
 ###Trackpad
+- Both `xf86-input-synaptics` and `xf86-input-libinput` work relatively well on the Dell Chromebook, but I found the latter to be slightly better, since it disables the trackpad while typing without any additional configuration.  
+- If you wish to use the driver that came with ChromeOS, you could try to install `xf86-input-cmt` from the AUR, or [build it yourself](https://github.com/hugegreenbug/xf86-input-cmt).  
+
+###Keyboard
+- Currently I am using the `chromebook` mapping of xkeyboard-config.  You can use this by using `localectl set-x11-keymap us chromebook`.  The full mappings can be found in the `chromebook` section of `/usr/share/X11/xkb/symbols/inet`.  
+- Backlighting can be enabled with: [chromebook_keyboard_backlight_driver](https://github.com/corcoran/chromebook_keyboard_backlight_driver).  
+(For Arch Linux, the modules should go in `/lib/modules/extramodules-4.3-ARCH`)
