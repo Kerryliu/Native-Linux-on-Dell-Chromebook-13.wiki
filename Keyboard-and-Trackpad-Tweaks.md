@@ -7,4 +7,4 @@
 - Currently I am using the `chromebook` mapping of xkeyboard-config.  You can use this by using `localectl set-x11-keymap us chromebook`.  The full mappings can be found in the `chromebook` section of `/usr/share/X11/xkb/symbols/inet`.  
 - Backlighting can be enabled with: [chromebook_keyboard_backlight_driver](https://github.com/corcoran/chromebook_keyboard_backlight_driver).  
 (For Arch Linux, the modules should go in `/lib/modules/extramodules-4.3-ARCH`)
-- For the shortcut keys to change the backlit keyboard brightness, I currently have shortcut keys mapped to `xdotool key --clearmodifiers XF86KbdBrightnessUp` and `xdotool key --clearmodifiers XF86KbdBrightnessDown` in Gnome. xdotool needs to be installed for this to work.  
+- For the shortcut keys to change the backlit keyboard brightness, I currently have shortcut keys mapped to `xdotool key --clearmodifiers XF86KbdBrightnessUp` and `xdotool key --clearmodifiers XF86KbdBrightnessDown` using the Gnome keyboard settings. xdotool needs to be installed for this to work.  
