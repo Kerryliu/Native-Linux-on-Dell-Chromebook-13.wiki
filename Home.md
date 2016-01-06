@@ -4,6 +4,7 @@ OK, well it's more like tips for installing Linux on a Dell Chromebook.  If this
 
 Before you begin, you should make sure that you have the following:
 - A backup of the ChromeOS operating system which came pre-installed in case something goes wrong.  
+- You claimed your free Google [goodies](https://www.google.com/chrome/devices/goodies.html).  
 - A usb/sd card image of the Linux distro you wish to install.  
 
 I currently have Arch Linux with Gnome installed on my Chromebook, though most popular distros _should_ install and run perfectly fine.  
