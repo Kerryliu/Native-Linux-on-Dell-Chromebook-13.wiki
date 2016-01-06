@@ -1,11 +1,12 @@
-**Welcome to the Dell Chromebook 13 guide(lines) for running Linux natively!**
+**Welcome to the Dell Chromebook 13 guide for running Linux natively!**
+
+OK, well it's more like tips for installing Linux on a Dell Chromebook.  If this is your first time installing linux on a chromebook, I suggest you use this "guide" more as a supplement as I may have omitted something obvious.  
 
 Before you begin, you should make sure that you have the following:
 - A backup of the ChromeOS operating system which came pre-installed in case something goes wrong.  
 - A usb/sd card image of the Linux distro you wish to install.  
 
 I currently have Arch Linux with Gnome installed on my Chromebook, though most popular distros _should_ install and run perfectly fine.  
-
 
 Issues and gripes that I currently have are:
 - Very, _very_ small amount of white noise when sound is turned on, only noticeable to me when I have headphones plugged in.  
