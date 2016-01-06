@@ -13,4 +13,4 @@ When asked, selection option #1 for RW_LEGACY.  This does not require removing t
 
 ###Additional Notes
 - To skip the developer screen on boot, you can follow the steps listed on the [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Chrome_OS_devices#Boot_to_SeaBIOS_by_default).  
-I have not done this, since it requires opening up the laptop and removing the write protect screw.  
+ - I have not done this, since it requires opening up the laptop and removing the write protect screw.  
