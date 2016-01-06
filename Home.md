@@ -1,4 +1,5 @@
-Welcome to the Dell Chromebook 13 guide for running Linux natively!
+**Welcome to the Dell Chromebook 13 guide for running Linux natively!**
+(More of a collection of Notes)
 
 Before you begin, you should make sure that you have the following:
 - A backup of the ChromeOS operating system which came pre-installed in case something goes wrong.  
