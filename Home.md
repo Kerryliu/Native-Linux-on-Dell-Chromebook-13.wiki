@@ -4,3 +4,4 @@ Before you begin, you should make sure that you have the following:
 - A backup of the ChromeOS operating system which came pre-installed in case something goes wrong.  
 - A usb/sd card image of the Linux distro you wish to install.  
 
+I currently have Arch Linux installed on my Chromebook, though most popular distros _should_ install and run perfectly fine.  
