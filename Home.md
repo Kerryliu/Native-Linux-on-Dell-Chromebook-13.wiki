@@ -6,6 +6,7 @@ Before you begin, you should make sure that you have the following:
 
 I currently have Arch Linux with Gnome installed on my Chromebook, though most popular distros _should_ install and run perfectly fine.  
 
+
 Issues and gripes that I currently have are:
 - Very, _very_ small amount of white noise when sound is turned on, only noticeable to me when I have headphones plugged in.  
 - Caps lock is now Super key.
