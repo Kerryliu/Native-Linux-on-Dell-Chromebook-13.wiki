@@ -6,7 +6,7 @@
 - Press `Ctrl + Alt + t` to open up a crosh window.  
 - Open a bash shell with the `shell` command.  
 - Enter: 
-`cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh'
+`cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh`
 This will run the script to install SeaBios.  
 When asked, selection option #1 for RW_LEGACY.  This does not require removing the write protect screw and allows you to easily restore ChromeOS.  
 - Once the script is done, inside a superuser shell enter: `crossystem dev_boot_usb=1 dev_boot_legacy=1`
