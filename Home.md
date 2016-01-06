@@ -1,6 +1,6 @@
 **Welcome to the Dell Chromebook 13 guide for running Linux natively!**
 
-OK, well it's more like tips for installing Linux on a Dell Chromebook.  If this is your first time installing linux on a chromebook, I suggest you use this "guide" more as a supplement as I may have omitted something obvious.  
+OK, well it's more like tips for installing Linux on a Dell Chromebook.  If this is your first time installing linux on a chromebook, I suggest you use this "guide" more as a supplement as I may have omitted something obvious.  The order that this guide goes in is roughly (See sidebar): `Enable Legacy Boot` -> `Linux Installation` -> `Keyboard, Trackpad, and Other Tweaks`
 
 Before you begin, you should make sure that you have the following:
 - A backup of the ChromeOS operating system which came pre-installed in case something goes wrong.  
