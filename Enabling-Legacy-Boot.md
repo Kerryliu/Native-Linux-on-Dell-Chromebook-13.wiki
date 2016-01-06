@@ -1,5 +1,6 @@
 ###Enable Developer Mode
 - In order to continue, Developer Mode needs to be enabled.  You can follow the steps listed on the [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Chrome_OS_devices#Enabling_developer_mode).  
+
 ###Install SeaBIOS
 - Boot up into ChromeOS, hold `ctrl+D` to skip the scary developer screen on boot.  
 - Press `Ctrl + Alt + t` to open up a crosh window.  
