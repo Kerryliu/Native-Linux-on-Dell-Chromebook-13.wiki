@@ -10,3 +10,8 @@
 - Backlighting can be enabled with: [chromebook_keyboard_backlight_driver](https://github.com/corcoran/chromebook_keyboard_backlight_driver).  
  - (For Arch Linux, the modules should go in `/lib/modules/extramodules-4.3-ARCH`)
  - For the shortcut keys to change the backlit keyboard brightness, I currently have shortcut keys mapped to `xdotool key --clearmodifiers XF86KbdBrightnessUp` and `xdotool key --clearmodifiers XF86KbdBrightnessDown` using the Gnome keyboard settings. (xdotool needs to be installed for this to work.  )
+
+###Other Misc. Tweaks
+- To get the boot sequence and grub to show, I added `GRUB_TERMINAL_OUTPUT=console` to the top of `/etc/default/grub`, and reran `grub-mkconfig -o /boot/grub/grub.cfg`
+- Microphone sensitivity needs to be at or below 30%ish otherwise it becomes way too sensitive.  
+- 
