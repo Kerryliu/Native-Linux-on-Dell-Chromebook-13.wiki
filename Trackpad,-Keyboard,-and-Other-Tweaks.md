@@ -1,4 +1,4 @@
-**Keep in mind that while these steps worked on Arch Linux, they may or may not work on other distributions**
+**Keep in mind that while these worked on Arch Linux, they may or may not work on other distributions.  **
 ###Trackpad
 - Both `xf86-input-synaptics` and `xf86-input-libinput` work relatively well on the Dell Chromebook, but I found the latter to be slightly better, since it disables the trackpad while typing without any additional configuration.  
 - If you wish to use the driver that came with ChromeOS, you could try to install `xf86-input-cmt` from the AUR, or [build it yourself](https://github.com/hugegreenbug/xf86-input-cmt).  
