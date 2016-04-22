@@ -15,4 +15,3 @@
 ###Other Misc. Tweaks
 - To get the boot sequence and grub to show, I added `GRUB_TERMINAL_OUTPUT=console` to the top of `/etc/default/grub`, and reran `grub-mkconfig -o /boot/grub/grub.cfg`
 - Microphone sensitivity needs to be at or below 30%ish otherwise it becomes way too sensitive.  
-- If you're using grub and the boot messages are all funky, you can add: `GRUB_TERMINAL_OUTPUT=console` at the very front of: `/etc/default/grub` and then update grub.
