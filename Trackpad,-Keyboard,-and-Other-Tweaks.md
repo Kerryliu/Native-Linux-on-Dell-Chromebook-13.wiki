@@ -15,3 +15,4 @@
 ###Other Misc. Tweaks
 - To get the boot sequence and grub to show, I added `GRUB_TERMINAL_OUTPUT=console` to the top of `/etc/default/grub`, and reran `grub-mkconfig -o /boot/grub/grub.cfg`
 - Microphone sensitivity needs to be at or below 30%ish otherwise it becomes way too sensitive.  
+- Turn off loopback using alsamixer if you're getting some white noise in your speakers/headphone jack.  
