@@ -7,7 +7,7 @@
 - Currently I am using the `chromebook` mapping of xkeyboard-config.  You can use this by using `localectl set-x11-keymap us chromebook`.  The full mappings can be found in the `chromebook` section of `/usr/share/X11/xkb/symbols/inet`.  
  - Function key combinations should work fine with `F1..F10`.  When pressed by themselves, the function keys act like they would on ChromeOS.  
  - `Right_Alt` is the modifier key.  ie. `Right_Alt + Backspace` = `Delete` and 'Right_Alt + `UpArrow` = `PageUp`.  
-- Backlighting can be enabled with: [chromebook_keyboard_backlight_driver](https://github.com/corcoran/chromebook_keyboard_backlight_driver).  
+- Backlighting can be enabled with: [chromebook_keyboard_backlight_driver](https://github.com/corcoran/chromebook_keyboard_backlight_driver). **Linux 4.7+ supports keyboard backlight now!** 
  - (For Arch Linux, the modules should go in `/lib/modules/extramodules-4.3-ARCH`)
  - For the shortcut keys to change the backlit keyboard brightness, I currently have shortcut keys mapped to `xdotool key --clearmodifiers XF86KbdBrightnessUp` and `xdotool key --clearmodifiers XF86KbdBrightnessDown` using the Gnome keyboard settings. (xdotool needs to be installed for this to work.  )
  - There is now a [package](https://aur.archlinux.org/packages/chromebook_keyboard_backlight_driver/) in the AUR for the backlit keyboard.  
